@@ -141,16 +141,17 @@ const questionBank = [
   }
 ];
 
-const levelTimes = { iniciante: 15, intermediario: 10, avancado: 7 };
+const levelTimes = { iniciante: 30, intermediario: 20, avancado: 15 };
+const maxLives = 10;
 let level = "iniciante";
 let questions = [];
 let current = 0;
 let score = 0;
-let lives = 3;
+let lives = maxLives;
 let streak = 0;
 let bestStreak = 0;
 let correctCount = 0;
-let timeLeft = 15;
+let timeLeft = levelTimes[level];
 let timerId = null;
 let answering = false;
 let soundEnabled = true;
@@ -212,7 +213,7 @@ function startGame() {
   questions = shuffle(questionBank).slice(0, 10);
   current = 0;
   score = 0;
-  lives = 3;
+  lives = maxLives;
   streak = 0;
   bestStreak = 0;
   correctCount = 0;
@@ -273,8 +274,8 @@ function updateTimer() {
 
 function updateHearts() {
   const hearts = document.getElementById("hearts");
-  hearts.textContent = `${"♥ ".repeat(lives)}${"♡ ".repeat(3 - lives)}`.trim();
-  hearts.setAttribute("aria-label", `${lives} vidas`);
+  hearts.textContent = `${"♥ ".repeat(lives)}${"♡ ".repeat(maxLives - lives)}`.trim();
+  hearts.setAttribute("aria-label", `${lives} tentativas restantes`);
 }
 
 function selectAnswer(index) {

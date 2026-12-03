@@ -23,22 +23,28 @@
           <svg class="sound-on" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M11 5 6.8 8.5H3v7h3.8L11 19V5Zm4.3 3.2a5.5 5.5 0 0 1 0 7.6M18 5.5a9 9 0 0 1 0 13" />
           </svg>
-        </button>rie um jogo pra mim aprenhero">
+        </button>
+      </header>
+
+      <section class="screen active" id="startScreen">
+        <div class="hero">
           <div class="eyebrow"><span></span> MISSÃO CIENTÍFICA</div>
           <h1 id="startTitle">Domine a <em>Química</em></h1>
           <p>Enfrente desafios sobre átomos, substâncias e reações. Aprenda, pontue e complete a jornada.</p>
-rie um jogo pra mim aprendifficulty-icon">I</span>
-              <span><strong>Iniciante</strong><small>15 segundos</small></span>
+          <div class="difficulty">
+            <button class="difficulty-card selected" type="button" data-level="iniciante">
+              <span class="difficulty-icon">I</span>
+              <span><strong>Iniciante</strong><small>30 segundos</small></span>
               <span class="check">✓</span>
             </button>
             <button class="difficulty-card" type="button" data-level="intermediario">
               <span class="difficulty-icon">II</span>
-              <span><strong>Intermediário</strong><small>10 segundos</small></span>
+              <span><strong>Intermediário</strong><small>20 segundos</small></span>
               <span class="check">✓</span>
             </button>
             <button class="difficulty-card" type="button" data-level="avancado">
               <span class="difficulty-icon">III</span>
-              <span><strong>Avançado</strong><small>7 segundos</small></span>
+              <span><strong>Avançado</strong><small>15 segundos</small></span>
               <span class="check">✓</span>
             </button>
           </div>
@@ -79,8 +85,8 @@ rie um jogo pra mim aprendifficulty-icon">I</span>
             <strong><b id="questionNumber">1</b>/<b id="questionTotal">10</b></strong>
           </div>
           <div class="status-block right">
-            <span>VIDAS</span>
-            <strong class="hearts" id="hearts" aria-label="3 vidas">♥ ♥ ♥</strong>
+            <span>TENTATIVAS</span>
+            <strong class="hearts" id="hearts" aria-label="10 tentativas">♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥</strong>
           </div>
         </div>
 
@@ -94,7 +100,7 @@ rie um jogo pra mim aprendifficulty-icon">I</span>
                 <circle class="timer-bg" cx="22" cy="22" r="19"></circle>
                 <circle class="timer-ring" id="timerRing" cx="22" cy="22" r="19"></circle>
               </svg>
-              <strong id="timeValue">15</strong>
+              <strong id="timeValue">30</strong>
             </div>
           </div>
 
