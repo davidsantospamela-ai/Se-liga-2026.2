@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0a1c" />
+    <title>Química em Foco</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-one" aria-hidden="true"></div>
+    <div class="orb orb-two" aria-hidden="true"></div>
+    <div class="chem-doodle doodle-top" aria-hidden="true">⚛</div>
+    <div class="chem-doodle doodle-bottom" aria-hidden="true">✳</div>
+
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Química em Foco">
+          <span class="brand-mark">QF</span>
+          <span>Química em Foco</span>
+        </a>
+        <button class="sound-button" id="soundButton" type="button" aria-label="Ativar som">
+          <svg class="sound-on" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6.8 8.5H3v7h3.8L11 19V5Zm4.3 3.2a5.5 5.5 0 0 1 0 7.6M18 5.5a9 9 0 0 1 0 13" />
+          </svg>
+        </button>rie um jogo pra mim aprenhero">
+          <div class="eyebrow"><span></span> MISSÃO CIENTÍFICA</div>
+          <h1 id="startTitle">Domine a <em>Química</em></h1>
+          <p>Enfrente desafios sobre átomos, substâncias e reações. Aprenda, pontue e complete a jornada.</p>
+rie um jogo pra mim aprendifficulty-icon">I</span>
+              <span><strong>Iniciante</strong><small>15 segundos</small></span>
+              <span class="check">✓</span>
+            </button>
+            <button class="difficulty-card" type="button" data-level="intermediario">
+              <span class="difficulty-icon">II</span>
+              <span><strong>Intermediário</strong><small>10 segundos</small></span>
+              <span class="check">✓</span>
+            </button>
+            <button class="difficulty-card" type="button" data-level="avancado">
+              <span class="difficulty-icon">III</span>
+              <span><strong>Avançado</strong><small>7 segundos</small></span>
+              <span class="check">✓</span>
+            </button>
+          </div>
+
+          <button class="primary-button" id="startButton" type="button">
+            Começar missão
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <aside class="molecule-visual" aria-label="Ilustração de átomo">
+          <div class="atom">
+            <div class="nucleus">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="orbit orbit-one"><span></span></div>
+            <div class="orbit orbit-two"><span></span></div>
+            <div class="orbit orbit-three"><span></span></div>
+          </div>
+          <div class="element-tile"><small>1</small><strong>H</strong><span>HIDROGÊNIO</span></div>
+          <div class="water-molecule" aria-label="Molécula de água">
+            <span class="bond bond-left"></span><span class="bond bond-right"></span>
+            <i class="oxygen">O</i><i class="hydrogen hydrogen-left">H</i><i class="hydrogen hydrogen-right">H</i>
+            <b>H₂O</b>
+          </div>
+          <div class="formula">NaCl <span>CO₂</span></div>
+        </aside>
+      </section>
+
+      <section class="screen" id="gameScreen" aria-live="polite">
+        <div class="game-header">
+          <div class="status-block">
+            <span>PONTOS</span>
+            <strong id="score">000</strong>
+          </div>
+          <div class="status-block center">
+            <span>QUESTÃO</span>
+            <strong><b id="questionNumber">1</b>/<b id="questionTotal">10</b></strong>
+          </div>
+          <div class="status-block right">
+            <span>VIDAS</span>
+            <strong class="hearts" id="hearts" aria-label="3 vidas">♥ ♥ ♥</strong>
+          </div>
+        </div>
+
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+        <article class="question-card">
+          <div class="question-meta">
+            <span class="category" id="category">Estrutura da matéria</span>
+            <div class="timer" id="timer" aria-label="Tempo restante">
+              <svg viewBox="0 0 44 44" aria-hidden="true">
+                <circle class="timer-bg" cx="22" cy="22" r="19"></circle>
+                <circle class="timer-ring" id="timerRing" cx="22" cy="22" r="19"></circle>
+              </svg>
+              <strong id="timeValue">15</strong>
+            </div>
+          </div>
+
+          <h2 id="questionText">Qual é a menor unidade que conserva as propriedades de um elemento químico?</h2>
+          <div class="answers" id="answers"></div>
+          <div class="feedback" id="feedback" role="status"></div>
+        </article>
+      </section>
+
+      <section class="screen" id="resultScreen" aria-labelledby="resultTitle">
+        <div class="result-card">
+          <div class="result-badge" id="resultBadge">✓</div>
+          <div class="eyebrow centered"><span></span> MISSÃO CONCLUÍDA <span></span></div>
+          <h2 id="resultTitle">Excelente trabalho!</h2>
+          <p id="resultMessage">Você dominou os principais conceitos desta etapa.</p>
+
+          <div class="result-stats">
+            <div><span>PONTUAÇÃO</span><strong id="finalScore">0</strong></div>
+            <div><span>ACERTOS</span><strong id="finalCorrect">0/10</strong></div>
+            <div><span>MAIOR SEQUÊNCIA</span><strong id="finalStreak">0</strong></div>
+          </div>
+
+          <button class="primary-button" id="restartButton" type="button">
+            Jogar novamente
+            <span aria-hidden="true">↻</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
